@@ -1,0 +1,1 @@
+Add your project image files and MP4 video clips in this folder. Update the media gallery HTML placeholders in index.html with the exact filenames.
